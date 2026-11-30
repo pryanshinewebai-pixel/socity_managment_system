@@ -6,20 +6,45 @@ import Dashboard from './pages/super-admin/Dashboard';
 import Societies from './pages/super-admin/Societies';
 import SocietyDetails from './pages/super-admin/SocietyDetails';
 import Admins from './pages/super-admin/Admins';
-
+import SocietyAdminLogin from './pages/society-admin/SocietyAdminLogin';
+import SocietyAdminDashboard from './pages/society-admin/Dashboard';
+import SocietyAdminLayout from './layouts/SocietyAdminLayout';
+import SocietyAdminSocietyDetails from './pages/society-admin/SocietyDetails';
+import Residents from './pages/society-admin/Residents';
+import Maintenance from './pages/society-admin/Maintenance';
+import Expenses from './pages/society-admin/Expenses';
+import Complaints from './pages/society-admin/Complaints';
 function App() {
   return (
     <BrowserRouter>
       <Routes>
         <Route path="/super-admin/login" element={<SuperAdminLogin />} />
 
-        <Route path="*" element={<Navigate to="/super-admin/login" replace />} />
+
         <Route path="/super-admin" element={<SuperAdminLayout />}>
           <Route path="dashboard" element={<Dashboard />} />
           <Route path="societies" element={<Societies />} />
           <Route path="societies/:id" element={<SocietyDetails />} />
           <Route path="admins" element={<Admins />} />
+
         </Route>
+
+        <Route
+          path="/admin/login"
+          element={<SocietyAdminLogin />}
+        />
+
+        <Route path="/admin" element={<SocietyAdminLayout />}>
+          <Route path="dashboard" element={<SocietyAdminDashboard />} />
+          <Route path="society" element={<SocietyAdminSocietyDetails />} />
+          <Route path="residents" element={<Residents />} />
+          <Route path="maintenance" element={<Maintenance />} />
+          <Route path="expenses" element={<Expenses />} />
+          <Route path="complaints" element={<Complaints />} />
+
+        </Route>
+
+        <Route path="*" element={<Navigate to="/super-admin/login" replace />} />
 
       </Routes>
     </BrowserRouter>
