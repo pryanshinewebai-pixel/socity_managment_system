@@ -16,6 +16,8 @@ import Expenses from './pages/society-admin/Expenses';
 import Complaints from './pages/society-admin/Complaints';
 import Visitors from './pages/society-admin/Visitors';
 import Meetings from './pages/society-admin/Meetings';
+import FacilityBooking from './pages/society-admin/FacilityBooking';
+import AccountingBilling from "@/pages/society-admin/AccountingBilling";
 
 function App() {
   return (
@@ -46,6 +48,8 @@ function App() {
           <Route path="complaints" element={<Complaints />} />
           <Route path="visitors" element={<Visitors />} />
           <Route path="meetings" element={<Meetings />} />
+          <Route path="facility-booking" element={<FacilityBooking />} />
+          <Route path="accounting-billing" element={<AccountingBilling />} />
         </Route>
 
         <Route path="*" element={<Navigate to="/super-admin/login" replace />} />

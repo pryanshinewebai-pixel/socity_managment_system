@@ -12,6 +12,8 @@ import {
     Settings,
     LogOut,
     CalendarDays,
+    CalendarCheck,
+    ReceiptText,
 } from 'lucide-react';
 
 const menuItems = [
@@ -24,7 +26,8 @@ const menuItems = [
     { name: 'Visitors', path: '/admin/visitors', icon: ClipboardList },
     { name: 'Meeting & Polls', path: '/admin/meetings', icon: CalendarDays },
     { name: 'Notices', path: '/admin/notices', icon: Bell },
-];
+    { name: 'Facility Booking', path: '/admin/facility-booking', icon: CalendarCheck },
+    { name: 'Account & Billing', path: '/admin/accounting-billing', icon: ReceiptText },];
 
 function SocietyAdminSidebar() {
     return (
