@@ -11,6 +11,7 @@ import {
     Bell,
     Settings,
     LogOut,
+    CalendarDays,
 } from 'lucide-react';
 
 const menuItems = [
@@ -21,6 +22,7 @@ const menuItems = [
     { name: 'Expenses', path: '/admin/expenses', icon: Wallet },
     { name: 'Complaints', path: '/admin/complaints', icon: MessageSquare },
     { name: 'Visitors', path: '/admin/visitors', icon: ClipboardList },
+    { name: 'Meeting & Polls', path: '/admin/meetings', icon: CalendarDays },
     { name: 'Notices', path: '/admin/notices', icon: Bell },
 ];
 

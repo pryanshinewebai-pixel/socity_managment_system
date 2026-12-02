@@ -14,6 +14,9 @@ import Residents from './pages/society-admin/Residents';
 import Maintenance from './pages/society-admin/Maintenance';
 import Expenses from './pages/society-admin/Expenses';
 import Complaints from './pages/society-admin/Complaints';
+import Visitors from './pages/society-admin/Visitors';
+import Meetings from './pages/society-admin/Meetings';
+
 function App() {
   return (
     <BrowserRouter>
@@ -41,7 +44,8 @@ function App() {
           <Route path="maintenance" element={<Maintenance />} />
           <Route path="expenses" element={<Expenses />} />
           <Route path="complaints" element={<Complaints />} />
-
+          <Route path="visitors" element={<Visitors />} />
+          <Route path="meetings" element={<Meetings />} />
         </Route>
 
         <Route path="*" element={<Navigate to="/super-admin/login" replace />} />
